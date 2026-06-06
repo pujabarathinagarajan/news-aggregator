@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News Aggregator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Unified News Feed</h1>
+    <p class="subtitle">Multi-source aggregated &amp; deduplicated stories · <a href="/swagger.html">API Docs</a></p>
+  </header>
+
+  <section class="controls">
+    <div class="control-group">
+      <label for="sourceFilter">Source</label>
+      <input id="sourceFilter" type="text" placeholder="e.g. TechPulse" />
+    </div>
+    <div class="control-group">
+      <label for="categoryFilter">Category</label>
+      <input id="categoryFilter" type="text" placeholder="e.g. Technology" />
+    </div>
+    <div class="control-group">
+      <label for="sortOrder">Sort</label>
+      <select id="sortOrder">
+        <option value="desc">Newest first</option>
+        <option value="asc">Oldest first</option>
+      </select>
+    </div>
+    <button id="applyFilters">Apply</button>
+    <button id="refreshBtn" class="secondary">Refresh sources</button>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <main id="storyList" class="story-list"></main>
+
+  <aside id="detailPanel" class="detail-panel hidden">
+    <button id="closeDetail" class="close-btn">&times;</button>
+    <div id="detailContent"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
