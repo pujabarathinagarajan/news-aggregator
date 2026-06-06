@@ -1,0 +1,244 @@
+openapi: 3.0.3
+info:
+  title: News Aggregator API
+  description: |
+    REST API for the multi-source news aggregator.
+    Ingests articles from mock sources, normalizes and deduplicates them,
+    and exposes a unified query interface.
+  version: 1.0.0
+  contact:
+    name: News Aggregator
+
+servers:
+  - url: http://localhost:3000
+    description: Local development
+
+tags:
+  - name: Stories
+    description: Aggregated news stories
+  - name: System
+    description: Health, stats, and refresh
+
+paths:
+  /api/stories:
+    get:
+      tags: [Stories]
+      summary: List aggregated stories
+      description: Returns deduplicated stories with optional filtering and sorting by recency.
+      operationId: listStories
+      parameters:
+        - name: source
+          in: query
+          description: Filter by source name (partial, case-insensitive)
+          schema:
+            type: string
+          example: TechPulse
+        - name: category
+          in: query
+          description: Filter by category/topic (partial, case-insensitive)
+          schema:
+            type: string
+          example: Technology
+        - name: sort
+          in: query
+          description: Sort order by publication date
+          schema:
+            type: string
+            enum: [asc, desc]
+            default: desc
+      responses:
+        '200':
+          description: Story list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StoryListResponse'
+              example:
+                count: 2
+                stories:
+                  - id: story_57cd9c25
+                    title: AI Breakthrough
+                    summary: Researchers unveil a new model.
+                    publishedAt: '2026-06-06T08:00:00.000Z'
+                    category: Technology
+                    sourceCount: 3
+                    sourceNames: [TechPulse RSS, GlobalNews Wire, City Herald]
+
+  /api/stories/{id}:
+    get:
+      tags: [Stories]
+      summary: Get story with source attributions
+      description: Returns a single aggregated story including all original source attributions.
+      operationId: getStoryById
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Canonical story ID
+          schema:
+            type: string
+          example: story_57cd9c25
+      responses:
+        '200':
+          description: Story detail
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StoryDetail'
+        '404':
+          description: Story not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /api/refresh:
+    post:
+      tags: [System]
+      summary: Trigger manual refresh
+      description: Re-ingests all sources, re-normalizes, deduplicates, and persists to disk.
+      operationId: refreshSources
+      responses:
+        '200':
+          description: Refresh completed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RefreshResponse'
+        '500':
+          description: Refresh failed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /api/stats:
+    get:
+      tags: [System]
+      summary: Aggregator statistics
+      description: Returns counts, last refresh time, and ingestion error count.
+      operationId: getStats
+      responses:
+        '200':
+          description: Aggregator stats
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StatsResponse'
+
+  /api/health:
+    get:
+      tags: [System]
+      summary: Health check
+      operationId: healthCheck
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+
+components:
+  schemas:
+    StorySummary:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Canonical deduplicated story ID
+        title:
+          type: string
+        summary:
+          type: string
+        publishedAt:
+          type: string
+          format: date-time
+        category:
+          type: string
+          nullable: true
+        sourceCount:
+          type: integer
+          description: Number of source attributions merged into this story
+        sourceNames:
+          type: array
+          items:
+            type: string
+
+    Attribution:
+      type: object
+      properties:
+        sourceName:
+          type: string
+        sourceArticleId:
+          type: string
+        title:
+          type: string
+        summary:
+          type: string
+        publishedAt:
+          type: string
+          format: date-time
+        url:
+          type: string
+          format: uri
+        category:
+          type: string
+          nullable: true
+
+    StoryDetail:
+      allOf:
+        - $ref: '#/components/schemas/StorySummary'
+        - type: object
+          properties:
+            attributions:
+              type: array
+              items:
+                $ref: '#/components/schemas/Attribution'
+
+    StoryListResponse:
+      type: object
+      properties:
+        count:
+          type: integer
+        stories:
+          type: array
+          items:
+            $ref: '#/components/schemas/StorySummary'
+
+    RefreshResponse:
+      type: object
+      properties:
+        message:
+          type: string
+        storyCount:
+          type: integer
+        errors:
+          type: array
+          items:
+            type: string
+          description: Ingestion warnings from malformed records or failed sources
+
+    StatsResponse:
+      type: object
+      properties:
+        totalStories:
+          type: integer
+        totalAttributions:
+          type: integer
+        lastRefreshedAt:
+          type: string
+          format: date-time
+          nullable: true
+        errorCount:
+          type: integer
+
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
