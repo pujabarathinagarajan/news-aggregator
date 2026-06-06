@@ -1,0 +1,90 @@
+{
+  "feed": {
+    "meta": { "provider": "City Herald" },
+    "entries": [
+      {
+        "id": "ch-501",
+        "content": {
+          "title": "Breakthrough AI Model Tops Benchmark Rankings",
+          "body": "Scientists announce an AI breakthrough that leads benchmark leaderboards worldwide.",
+          "tags": ["AI", "Science"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-06T08:30:00.000Z" },
+          "canonical": "https://cityherald.example/ai-benchmark-leader"
+        }
+      },
+      {
+        "id": "ch-502",
+        "content": {
+          "title": "Local Festival Draws Record Crowds",
+          "body": "The annual summer festival attracted over 100,000 visitors this weekend.",
+          "tags": ["Local", "Events"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-06T09:00:00.000Z" },
+          "canonical": "https://cityherald.example/summer-festival-2026"
+        }
+      },
+      {
+        "id": "ch-504",
+        "content": {
+          "title": "City Council Approves Affordable Housing Expansion",
+          "body": "Officials voted to rezone three districts, aiming to add 2,000 new units over the next five years.",
+          "tags": ["Local", "Housing"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-05T10:30:00.000Z" },
+          "canonical": "https://cityherald.example/affordable-housing-vote"
+        }
+      },
+      {
+        "id": "ch-505",
+        "content": {
+          "title": "Historic Heatwave Grips Pacific Northwest",
+          "body": "Temperatures are forecast to exceed 110°F in several cities, prompting emergency cooling centers to open.",
+          "tags": ["Weather", "Environment"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-04T07:00:00.000Z" },
+          "canonical": "https://cityherald.example/pacific-heatwave-2026"
+        }
+      },
+      {
+        "id": "ch-506",
+        "content": {
+          "title": "University Research Team Wins International Robotics Prize",
+          "body": "Students built an autonomous rescue robot that navigated a disaster simulation course in record time.",
+          "tags": ["Education", "Technology"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-01T15:45:00.000Z" },
+          "canonical": "https://cityherald.example/robotics-prize-win"
+        }
+      },
+      {
+        "id": "ch-507",
+        "content": {
+          "title": "Downtown Metro Line Reopens After Month-Long Repairs",
+          "body": "Commuters welcomed restored service on the Blue Line, which had been shut down for tunnel reinforcement work.",
+          "tags": ["Local", "Transit"]
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-06T12:00:00.000Z" },
+          "canonical": "https://cityherald.example/metro-blue-line-reopens"
+        }
+      },
+      {
+        "id": "ch-503",
+        "content": {
+          "title": "Markets Jump After Jobs Data",
+          "body": "Financial markets rose sharply following a stronger-than-expected jobs report."
+        },
+        "metadata": {
+          "published": { "iso": "2026-06-06T06:45:00.000Z" },
+          "canonical": "https://cityherald.example/markets-jobs-data"
+        }
+      }
+    ]
+  }
+}

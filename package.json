@@ -1,0 +1,16 @@
+{
+  "name": "news-aggregator",
+  "version": "1.0.0",
+  "description": "Multi-source news aggregator with normalization, fuzzy deduplication, and REST API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": ["news", "aggregator", "deduplication"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

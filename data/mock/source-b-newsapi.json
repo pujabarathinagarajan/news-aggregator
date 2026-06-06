@@ -1,0 +1,67 @@
+{
+  "status": "ok",
+  "source": "GlobalNews Wire",
+  "articles": [
+    {
+      "article_id": "gnw-101",
+      "headline": "New AI Model Breaks Records on Industry Benchmarks",
+      "snippet": "A newly released AI system has achieved top scores on widely used evaluation benchmarks, signaling rapid progress in the field.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-06T08:15:00Z",
+      "web_url": "https://globalnews.example/story/ai-model-record",
+      "topic": "tech"
+    },
+    {
+      "article_id": "gnw-102",
+      "headline": "Electric Vehicle Sales Surge in Q2",
+      "snippet": "Automakers report double-digit growth in EV deliveries as charging infrastructure expands.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-06T07:00:00Z",
+      "web_url": "https://globalnews.example/story/ev-sales-q2",
+      "topic": "automotive"
+    },
+    {
+      "article_id": "gnw-104",
+      "headline": "World Health Organization Declares End to Regional Outbreak",
+      "snippet": "Health officials credit rapid vaccination campaigns and improved surveillance for containing the virus spread.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-05T18:30:00Z",
+      "web_url": "https://globalnews.example/story/who-outbreak-end",
+      "topic": "health"
+    },
+    {
+      "article_id": "gnw-105",
+      "headline": "Champions League Final Set for Dramatic Overtime Finish",
+      "snippet": "Underdogs force extra time with a last-minute equalizer in one of the most thrilling finals in recent memory.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-04T21:00:00Z",
+      "web_url": "https://globalnews.example/story/champions-league-final",
+      "topic": "sports"
+    },
+    {
+      "article_id": "gnw-106",
+      "headline": "Central Bank Holds Interest Rates Steady Amid Inflation Concerns",
+      "snippet": "Policymakers opted to pause rate cuts while signaling flexibility if economic data weakens further.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-03T09:15:00Z",
+      "web_url": "https://globalnews.example/story/central-bank-rates",
+      "topic": "business"
+    },
+    {
+      "article_id": "gnw-107",
+      "headline": "Startup Unveils Solid-State Battery With 800-Mile Range",
+      "snippet": "The prototype cell could reach commercial production by 2028, potentially transforming long-distance EV travel.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-06T17:45:00Z",
+      "web_url": "https://globalnews.example/story/solid-state-battery",
+      "topic": "tech"
+    },
+    {
+      "article_id": "gnw-103",
+      "headline": "Partial Article Missing URL",
+      "snippet": "This article has no URL and should be skipped.",
+      "source_name": "GlobalNews Wire",
+      "timestamp": "2026-06-06T04:00:00Z"
+    }
+  ]
+}

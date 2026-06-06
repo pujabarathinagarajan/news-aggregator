@@ -1,0 +1,62 @@
+{
+  "channel": {
+    "title": "TechPulse RSS",
+    "items": [
+      {
+        "guid": "tp-001",
+        "title": "AI Breakthrough: New Model Sets Record on Benchmarks",
+        "description": "Researchers unveil a language model that outperforms previous state-of-the-art systems on standard AI benchmarks.",
+        "link": "https://techpulse.example/ai-breakthrough-2026",
+        "pubDate": "Sat, 06 Jun 2026 08:00:00 GMT",
+        "category": "Technology"
+      },
+      {
+        "guid": "tp-002",
+        "title": "Global Markets Rally on Strong Jobs Report",
+        "description": "Stock indices hit new highs as employment data exceeds analyst expectations across major economies.",
+        "link": "https://techpulse.example/markets-rally-jobs",
+        "pubDate": "Sat, 06 Jun 2026 06:30:00 GMT",
+        "category": "Business"
+      },
+      {
+        "guid": "tp-004",
+        "title": "James Webb Telescope Spots Earth-Like Exoplanet",
+        "description": "Astronomers confirm atmospheric signatures on a rocky planet 40 light-years away, raising hopes in the search for life.",
+        "link": "https://techpulse.example/webb-exoplanet-discovery",
+        "pubDate": "Thu, 05 Jun 2026 14:20:00 GMT",
+        "category": "Science"
+      },
+      {
+        "guid": "tp-005",
+        "title": "Major Cybersecurity Breach Hits Global Retail Chain",
+        "description": "Millions of customer records may have been exposed in a coordinated attack targeting point-of-sale systems worldwide.",
+        "link": "https://techpulse.example/retail-cyber-breach",
+        "pubDate": "Wed, 04 Jun 2026 11:45:00 GMT",
+        "category": "Technology"
+      },
+      {
+        "guid": "tp-006",
+        "title": "Renewable Energy Surpasses Coal in US Power Grid",
+        "description": "Solar and wind generation accounted for more than half of electricity production last month for the first time on record.",
+        "link": "https://techpulse.example/renewables-milestone",
+        "pubDate": "Mon, 02 Jun 2026 16:00:00 GMT",
+        "category": "Environment"
+      },
+      {
+        "guid": "tp-007",
+        "title": "Late-Night Senate Passes Infrastructure Spending Bill",
+        "description": "Lawmakers approved a bipartisan package funding roads, broadband, and water projects after a marathon voting session.",
+        "link": "https://techpulse.example/infrastructure-bill-passed",
+        "pubDate": "Fri, 06 Jun 2026 23:15:00 GMT",
+        "category": "Politics"
+      },
+      {
+        "guid": "tp-003",
+        "title": "   ",
+        "description": "Malformed entry missing title",
+        "link": "https://techpulse.example/bad-entry",
+        "pubDate": "Sat, 06 Jun 2026 05:00:00 GMT"
+      }
+    ]
+  }
+}
